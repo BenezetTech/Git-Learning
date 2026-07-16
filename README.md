@@ -15,4 +15,8 @@ Today I learned:
 
 I am committed to becoming a better software engineer one step at a time.
 
+
+Today I learned about the Git workflow.
+
+
 — Benezet
